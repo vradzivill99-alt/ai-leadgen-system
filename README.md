@@ -28,3 +28,9 @@ Example:
 - Automates lead qualification
 - Improves conversion rate
 - Reduces manual sales effort
+
+## ⚙️ Use Cases
+
+- Business automation
+- AI-powered workflows
+- Backend AI systems
